@@ -1,6 +1,15 @@
-# ☁️ Nimbus
+<p align="center">
+  <img alt="Nimbus — My personal cloud and self-hosting server." src="assets/nimbus-readme-banner.png">
+</p>
 
-Nimbus started from a simple need: keeping the photos and files that matter most to me on hardware I own, instead of relying only on iCloud. It has since become the place where I self-host my own side projects.
+<p align="center">
+  <a href="#what-it-does">What it does</a> ·
+  <a href="#stack">Stack</a> ·
+  <a href="#data--backups">Data & backups</a> ·
+  <a href="#roadmap">Roadmap</a>
+</p>
+
+**Nimbus** started from a simple need: keeping the photos and files that matter most to me on hardware I own, instead of relying only on iCloud. It has since become the place where I self-host my own side projects.
 
 ## What it does
 
